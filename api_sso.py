@@ -292,4 +292,5 @@ async def me(claims: dict = Depends(get_current_claims)):
 
 
 if __name__ == '__main__':
-    uvicorn.run('appstreamlitsso:app', reload=True)
+
+    uvicorn.run('api_sso:app', reload=True)
